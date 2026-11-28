@@ -1,12 +1,20 @@
-# boot-to-claude
+# TinyMonOS
+
+An operating system entirely written by AI, built by a compiler entirely
+written by AI. Claude, working as a coding agent in Claude Code, wrote every
+line; the human set the goals and wrote no code.
+
+- Transcripts of the sessions: https://github.com/monperrus/boot-to-claude-paper
+- Verification site (transcript by phase, defects, oracle runs, screencasts):
+  https://monperrus.github.io/boot-to-claude-website
 
 A from-scratch, single-tasking x86 OS for QEMU/KVM: a custom two-stage
 boot loader, a monolithic kernel with its own tiny filesystem (tinyfs), an
 interactive shell, a dynamic scripting language, and a small C-like
 compiler with its own bytecode VM.
 
-Every line of OS/filesystem/language source in this repo is hand-written
-for this project - including the toolchain that builds it. `toolchain/`
+Every line of OS/filesystem/language source in this repo was written by the
+agent for this project - including the toolchain that builds it. `toolchain/`
 is a self-hosted assembler, C compiler, and linker (see
 [`docs/toolchain.md`](docs/toolchain.md)) that replaces `nasm`/`gcc`/
 `ld`/`objcopy` entirely: the host's real `gcc` is used exactly once, to
