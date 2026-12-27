@@ -6,7 +6,7 @@ line; the human set the goals and wrote no code.
 
 - Transcripts of the sessions: https://github.com/monperrus/boot-to-claude-paper
 - Verification site (transcript by phase, defects, oracle runs, screencasts):
-  https://monperrus.github.io/boot-to-claude-website
+  https://monperrus.github.io/TinyMonOS-paper
 
 A from-scratch, single-tasking x86 OS for QEMU/KVM: a custom two-stage
 boot loader, a monolithic kernel with its own tiny filesystem (tinyfs), an
